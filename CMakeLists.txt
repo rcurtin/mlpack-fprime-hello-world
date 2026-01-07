@@ -6,6 +6,8 @@
 cmake_minimum_required(VERSION 3.24.2)
 project(FprimeHelloWorld C CXX)
 
+set(CMAKE_CXX_STANDARD 17)
+
 ###
 # F' Core Setup
 # This includes all of the F prime core components, and imports the make-system.
